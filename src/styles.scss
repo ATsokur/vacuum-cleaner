@@ -1,1 +1,48 @@
-/* You can add global styles to this file, and also import other style files */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css");
+
+
+:root {
+  --font-family: "Rubik";
+  --bg: #f8f8fa;
+  --main-bg: #f3f3f3;
+  --yandex: #fbdf32;
+  --blue: #0a48b8;
+  --black-300: #dadada;
+  --black-700: #333;
+  --black-500: #808080;
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: var(--font-family, 'sans-serif');
+}
+
+body {
+  background: var(--main-bg);
+}
+
+h1, h2, h3, h4, h5, figure, p, ol, ul {
+  margin: 0;
+}
+
+ol[role="list"], ul[role="list"] {
+  list-style: none;
+  padding-inline: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+
