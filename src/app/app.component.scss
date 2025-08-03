@@ -1,6 +1,5 @@
 .vacuum__cleaner {
-  margin: 113px 120px 0 120px;
-  // margin-top: 113px;
+  margin: 113px 120px 113px 120px;
   padding: 32px;
   border-radius: 32px;
   background: var(--white);
@@ -78,7 +77,6 @@
   flex-direction: column;
   row-gap: 16px;
   width: 120px;
-  // height: 680px;
 
   & .slider-img__wrapper {
     display: grid;
@@ -106,7 +104,7 @@
       }
     }
 
-    & .vacuum__cleaner-card+.vacuum__cleaner-card {
+    & .vacuum__cleaner-card + .vacuum__cleaner-card {
       margin-top: 16px;
     }
   }
@@ -139,7 +137,7 @@
     width: 96px;
     height: 96px;
     background: linear-gradient(#fff, #fff) padding-box,
-                linear-gradient(225deg, #e9d418 0%, #e57105 100%) border-box;
+      linear-gradient(225deg, #e9d418 0%, #e57105 100%) border-box;
     border-radius: 100%;
     border: 10px solid transparent;
     font-size: 40px;
@@ -169,7 +167,7 @@
       position: relative;
 
       &::before {
-        content: '';
+        content: "";
         display: block;
         max-width: calc(100% - 32px);
         height: inherit;
@@ -220,7 +218,6 @@
   line-height: 150%;
   color: var(--black-700);
 
-
   & .review__title {
     font-size: 32px;
     line-height: 125%;
@@ -250,9 +247,10 @@
       display: none;
     }
     & span::before {
-      content: '';
+      content: "";
       display: block;
-      background: url('/assets/icons/chevron.svg') center center / cover no-repeat;
+      background: url("/assets/icons/chevron.svg") center center / cover
+        no-repeat;
       width: 24px;
       height: 24px;
       position: absolute;
@@ -279,25 +277,18 @@
       position: relative;
     }
     span + span::before {
-      content: '';
+      content: "";
       display: block;
-      background: url('/assets/icons/chevron.svg') center center / cover no-repeat;
+      background: url("/assets/icons/chevron.svg") center center / cover
+        no-repeat;
       width: 24px;
       height: 24px;
       transform: rotate(180deg);
       position: absolute;
       right: -34px;
     }
-
-    // & .chevron__img::after{
-    //   content: '';
-
-    // }
   }
-
 }
-
-
 
 .equipment__wrapper {
   margin-top: 64px;
@@ -315,13 +306,15 @@
   & .equipment__list {
     margin-top: 32px;
     margin-left: 16px;
+    display: grid;
+    row-gap: 20px;
     list-style: none;
 
     & .equipment__list-item {
       position: relative;
     }
     & .equipment__list-item::before {
-      content: '';
+      content: "";
       display: block;
       position: absolute;
       left: -16px;
@@ -333,9 +326,3 @@
     }
   }
 }
-
-
-
-
-
-
